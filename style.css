@@ -1,0 +1,426 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f6ff;
+    color: #202044;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 7%;
+    background: white;
+}
+
+.navbar h2 {
+    color: #7654d8;
+    font-size: 26px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #444;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: #7654d8;
+}
+
+.hero {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #f7f6ff, #e9e3ff);
+}
+
+.tagline {
+    color: #7654d8;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #7654d8;
+}
+
+.description {
+    max-width: 550px;
+    line-height: 1.8;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background: #7654d8;
+    color: white;
+    padding: 15px 28px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #5c3db5;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 25px 7%;
+    background: white;
+    color: #777;
+    font-size: 13px;
+}
+
+@media (max-width: 700px) {
+    .navbar, footer {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+}
+/* AI TUTOR PAGE */
+
+.tutor-container {
+    display: flex;
+    min-height: 100vh;
+    background: #f5f7ff;
+    font-family: Arial, sans-serif;
+}
+
+.tutor-sidebar {
+    width: 240px;
+    background: #172554;
+    color: white;
+    padding: 25px;
+}
+
+.tutor-sidebar h2 {
+    margin-bottom: 40px;
+}
+
+.tutor-sidebar button,
+.tutor-sidebar a {
+    display: block;
+    margin-top: 25px;
+    padding: 12px;
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+.tutor-main {
+    flex: 1;
+    padding: 40px;
+}
+
+.suggestions {
+    display: flex;
+    gap: 12px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+.suggestions button {
+    padding: 12px 18px;
+    border: 1px solid #c7d2fe;
+    border-radius: 10px;
+    background: white;
+    cursor: pointer;
+}
+
+.chat-box {
+    height: 350px;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    overflow-y: auto;
+    margin-bottom: 20px;
+}
+
+.bot-message,
+.user-message {
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 10px;
+    max-width: 75%;
+}
+
+.bot-message {
+    background: #e0e7ff;
+}
+
+.user-message {
+    background: #2563eb;
+    color: white;
+    margin-left: auto;
+}
+
+.chat-input {
+    display: flex;
+    gap: 10px;
+}
+
+.chat-input input {
+    flex: 1;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.chat-input button {
+    padding: 15px 25px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+/* =================================
+   SkillNest AI - AI TUTOR PAGE
+================================= */
+
+.tutor-container {
+    display: flex;
+    min-height: 100vh;
+    background: #f5f7ff;
+    font-family: Arial, sans-serif;
+}
+
+/* SIDEBAR */
+
+.tutor-sidebar {
+    width: 250px;
+    min-height: 100vh;
+    padding: 25px;
+    background: #172554;
+    color: white;
+    box-sizing: border-box;
+}
+
+.tutor-sidebar h2 {
+    font-size: 24px;
+    margin-bottom: 45px;
+}
+
+.tutor-sidebar h3 {
+    font-size: 20px;
+}
+
+.tutor-sidebar p {
+    color: #cbd5e1;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.tutor-sidebar button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 9px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.tutor-sidebar a {
+    display: block;
+    margin-top: 25px;
+    padding: 12px;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.tutor-sidebar a:hover {
+    background: #263b72;
+}
+
+/* MAIN CONTENT */
+
+.tutor-main {
+    flex: 1;
+    min-width: 0;
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+.tutor-main h1 {
+    color: #172554;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.tutor-main > p {
+    color: #64748b;
+}
+
+/* SUGGESTIONS */
+
+.suggestions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 30px 0;
+}
+
+.suggestions button {
+    padding: 13px 18px;
+    border: 1px solid #c7d2fe;
+    border-radius: 10px;
+    background: white;
+    color: #1e40af;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.suggestions button:hover {
+    background: #dbeafe;
+}
+
+/* CHAT BOX */
+
+.chat-box {
+    height: 350px;
+    padding: 20px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 15px;
+    overflow-y: auto;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+}
+
+/* CHAT MESSAGES */
+
+.bot-message,
+.user-message {
+    width: fit-content;
+    max-width: 75%;
+    padding: 13px 16px;
+    margin: 12px 0;
+    border-radius: 12px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.bot-message {
+    background: #e0e7ff;
+    color: #172554;
+}
+
+.user-message {
+    background: #2563eb;
+    color: white;
+    margin-left: auto;
+}
+
+/* CHAT INPUT */
+
+.chat-input {
+    display: flex;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.chat-input input {
+    flex: 1;
+    min-width: 0;
+    padding: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    outline: none;
+    font-size: 15px;
+}
+
+.chat-input input:focus {
+    border-color: #2563eb;
+}
+
+.chat-input button {
+    padding: 14px 25px;
+    border: none;
+    border-radius: 10px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+.chat-input button:hover,
+.tutor-sidebar button:hover {
+    background: #1d4ed8;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .tutor-container {
+        flex-direction: column;
+    }
+
+    .tutor-sidebar {
+        width: 100%;
+        min-height: auto;
+    }
+
+    .tutor-sidebar h2 {
+        margin-bottom: 15px;
+    }
+
+    .tutor-main {
+        padding: 20px;
+    }
+
+    .tutor-main h1 {
+        font-size: 24px;
+    }
+
+    .chat-box {
+        height: 350px;
+    }
+
+    .chat-input {
+        flex-wrap: wrap;
+    }
+
+    .chat-input input {
+        width: 100%;
+    }
+}

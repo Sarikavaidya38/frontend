@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Tutor | SkillNest AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="tutor-container">
+    <aside class="tutor-sidebar">
+        <h2>SkillNest AI</h2>
+        <h3>AI Tutor</h3>
+        <p>Your Personal Learning Assistant</p>
+        <button onclick="clearChat()">+ New Chat</button>
+        <a href="4-dashboard.html">Back to Dashboard</a>
+    </aside>
+
+    <main class="tutor-main">
+        <h1>Welcome to AI Tutor 👋</h1>
+        <p>What would you like to learn today?</p>
+
+        <div class="suggestions">
+            <button onclick="askQuestion('Explain Artificial Intelligence')">
+                Explain AI
+            </button>
+            <button onclick="askQuestion('Teach me Python basics')">
+                Learn Python
+            </button>
+            <button onclick="askQuestion('Explain Data Structures')">
+                Data Structures
+            </button>
+        </div>
+
+        <div id="chat-box" class="chat-box">
+            <div class="bot-message">
+                Hello! I am your AI Tutor. Ask me anything!
+            </div>
+        </div>
+
+        <div class="chat-input">
+            <input type="text" id="question"
+                placeholder="Ask your question...">
+            <button onclick="sendMessage()">Send</button>
+        </div>
+    </main>
+</div>
+
+<script src="tutor.js"></script>
+</body>
+</html>
