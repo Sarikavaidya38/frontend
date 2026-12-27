@@ -12,6 +12,15 @@ def init_db():
     conn = get_db()
     cur = conn.cursor()
 
+    cur.execute("""
+        CREATE TABLE IF NOT EXISTS users (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            email TEXT UNIQUE NOT NULL,
+            password_hash TEXT NOT NULL,
+            name TEXT NOT NULL
+        )
+    """)
+
     cur.execute(
         """
         CREATE TABLE IF NOT EXISTS quiz_results (
@@ -68,3 +77,6 @@ def init_db():
 
     conn.commit()
     conn.close()
+    
+    
+init_db()
