@@ -424,3 +424,48 @@ footer {
         width: 100%;
     }
 }
+body:has(form) {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+body:has(form) h1, body:has(form) h2 {
+  color: white;
+  margin-bottom: 20px;
+}
+form {
+  background: white;
+  padding: 35px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+  width: 100%;
+  max-width: 380px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+form input, form select {
+  padding: 13px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  width: 100%;
+  box-sizing: border-box;
+}
+form button {
+  padding: 13px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+form button:hover { background: #5568d3; }
+body:has(form) a { color: white; }
